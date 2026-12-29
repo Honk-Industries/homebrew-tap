@@ -1,9 +1,9 @@
 class Skein < Formula
   desc "Ask a language model about a directory"
   homepage "https://github.com/honk-industries/skein"
-  url "https://github.com/honk-industries/skein/releases/download/v0.3.0/skein-0.3.0-macos-arm64.tar.gz"
-  version "0.3.0"
-  sha256 "d6c6d8abf4468cdd4fe409ee65a2c1d05d4e4581a04ca39ab36e353627d9623f"
+  url "https://github.com/honk-industries/skein/releases/download/v0.3.1/skein-0.3.1-macos-arm64.tar.gz"
+  version "0.3.1"
+  sha256 "087a4ad5dabedb47cf269702d476e1648a084805606c2d800c929d957627ef72"
   license "Apache-2.0"
 
   depends_on arch: :arm64
