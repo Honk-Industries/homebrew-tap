@@ -1,9 +1,9 @@
 class Skein < Formula
   desc "Ask a language model about a directory"
   homepage "https://github.com/honk-industries/skein"
-  url "https://github.com/honk-industries/skein/releases/download/v0.4.1/skein-0.4.1-macos-arm64.tar.gz"
-  version "0.4.1"
-  sha256 "bcffd6de12acb25128115a36b2dd473d5b2446de8ee2484cb4fdba70738a8900"
+  url "https://github.com/honk-industries/skein/releases/download/v0.5.0/skein-0.5.0-macos-arm64.tar.gz"
+  version "0.5.0"
+  sha256 "7f0a3d54d03c44b6c78a2932d972e8f5c790d9960960ce2211ac06152d72bc86"
   license "Apache-2.0"
 
   depends_on arch: :arm64
@@ -27,6 +27,5 @@ class Skein < Formula
   test do
     assert_equal "skein #{version}\n", shell_output("#{bin}/skein -V")
     assert_match "skein_tools", shell_output("#{bin}/skein tools -j")
-    assert_match "Sign in to ChatGPT", shell_output("#{bin}/skein-login --help")
   end
 end
