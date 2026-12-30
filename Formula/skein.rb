@@ -1,5 +1,5 @@
 class Skein < Formula
-  desc "Ask a language model about a directory"
+  desc "Unix agent runtime for software engineering and research"
   homepage "https://github.com/honk-industries/skein"
   url "https://github.com/honk-industries/skein/releases/download/v0.5.2/skein-0.5.2-macos-arm64.tar.gz"
   version "0.5.2"
