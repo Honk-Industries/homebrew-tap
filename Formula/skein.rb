@@ -1,9 +1,9 @@
 class Skein < Formula
   desc "Unix agent runtime for software engineering and research"
   homepage "https://github.com/honk-industries/skein"
-  url "https://github.com/honk-industries/skein/releases/download/v0.5.2/skein-0.5.2-macos-arm64.tar.gz"
-  version "0.5.2"
-  sha256 "120c8bb01322a97654f51a2cd18d1fb5e47e0f1d91e3075c53e7374bcf83f7ec"
+  url "https://github.com/honk-industries/skein/releases/download/v0.6.0/skein-0.6.0-macos-arm64.tar.gz"
+  version "0.6.0"
+  sha256 "1e0d1863b3c9a5d3aeeb9f6fa64401c402b99d110bd407e564c4997c95e1fa28"
   license "Apache-2.0"
 
   depends_on arch: :arm64
